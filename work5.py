@@ -1,0 +1,1 @@
+print("1\n\t2\n\t\t3\n\t\t\t4\n\t\t\t\t5")

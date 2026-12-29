@@ -1,0 +1,6 @@
+#print("welcome\nto\npython")
+#print("welcome\n\tto\n\t\tpython")
+#print("this is too good\n\n\nthis is too bad")
+#print("welcome to \t\t turboc")
+#print("welcome to \\turboc")
+print("\"feel the \'sensation")
